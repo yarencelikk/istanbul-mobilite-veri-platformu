@@ -1,8 +1,8 @@
 {
   "ad": "Yaren Çelik",
-  "unvan": "",
-  "linkedin": "",
+  "unvan": "Bilgisayar Mühendisi",
+  "linkedin": "https://www.linkedin.com/in/emine-yaren-celik-815802296",
   "github": "https://github.com/yarencelikk/istanbul-mobilite-veri-platformu",
-  "hata": "",
-  "karar": ""
+  "hata": "Ocak ve Şubat'ta iki gün kaynakta iki kez gelmişti ve o günlerin yolculuğu iki katı görünüyordu. Tekrar eden satırları silmek gerçek yolculukları da siliyordu; bunun yerine yalnızca o iki günün sayısını ikiye bölerek düzelttim.",
+  "karar": "Köprü raporunu günlere bölmeden tek dosyada tuttum, çünkü tablo küçüktü ve günlük bölmek binlerce küçük dosya oluşturup sorguları yavaşlatırdı."
 }
