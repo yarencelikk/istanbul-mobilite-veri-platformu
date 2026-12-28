@@ -3,8 +3,10 @@
 ## Bulgum
 
 ① Panelde baktığım sayfanın adresi:
-② Orada gördüğüm şey:
-③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
+.../kesfet.html#hat-<adresteki kod>
+② Orada gördüğüm şey:Marmaray'da 24 Mart pazar günü 440.221 yolculuk var, ama 31 Mart pazar 356.844'e düşmüş, bir önceki pazardan yaklaşık %19 az.
+③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım): 31 Mart 2024 Türkiye'de yerel seçim günüydü (kaynak: YSK, 2024 Mahalli İdareler Genel Seçimi). Yolculuğun seçim yüzünden düştüğü tahmin.
+③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım)31 Mart 2024 Türkiye'de yerel seçim günüydü (kaynak: YSK, 2024 Mahalli İdareler Genel Seçimi). Yolculuğun seçim yüzünden düştüğü tahmin.
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
 
